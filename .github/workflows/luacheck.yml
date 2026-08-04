@@ -6,9 +6,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: leafo/gh-actions-lua@v10
+      - uses: lunarmodules/luacheck@v1
         with:
-          luaVersion: "luajit-openresty"
-      - uses: leafo/gh-actions-luarocks@v4
-      - run: luarocks install luacheck
-      - run: luacheck opdspull.koplugin
+          args: opdspull.koplugin
