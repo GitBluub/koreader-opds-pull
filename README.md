@@ -11,10 +11,15 @@ feed behind HTTP Basic auth.
 
 ## Install
 
-Copy the plugin folder into KOReader's `plugins/` directory, then restart
-KOReader:
+1. Download `opdspull.koplugin-vX.Y.Z.zip` from the
+   [latest release](https://github.com/GitBluub/koreader-opds-pull/releases/latest).
+2. Unzip it into KOReader's `plugins/` directory, so you end up with
+   `<koreader>/plugins/opdspull.koplugin/`.
+3. Restart KOReader.
 
-```
+Or from source:
+
+```sh
 git clone https://github.com/GitBluub/koreader-opds-pull
 cp -r koreader-opds-pull/opdspull.koplugin <koreader>/plugins/
 ```
